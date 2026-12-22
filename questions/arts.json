@@ -156,6 +156,61 @@
  },
  {
   "fr": {
+   "q": "Avec quoi un peintre étale-t-il la peinture sur sa toile ?",
+   "c": [
+    "Un peigne",
+    "Un pinceau",
+    "Une cuillère",
+    "Une règle"
+   ],
+   "f": "Les pinceaux fins en poils de martre sont très recherchés par les aquarellistes."
+  },
+  "en": {
+   "q": "What does a painter use to spread paint on a canvas?",
+   "c": [
+    "A comb",
+    "A brush",
+    "A spoon",
+    "A ruler"
+   ],
+   "f": "Fine sable-hair brushes are prized by watercolour painters."
+  },
+  "ar": {
+   "q": "بماذا يفرش الرسام الألوان على اللوحة؟",
+   "c": [
+    "المشط",
+    "الفرشاة",
+    "الملعقة",
+    "المسطرة"
+   ],
+   "f": "يفضّل رسامو الألوان المائية الفرش المصنوعة من شعر السمور."
+  },
+  "es": {
+   "q": "¿Con qué extiende un pintor la pintura sobre el lienzo?",
+   "c": [
+    "Un peine",
+    "Un pincel",
+    "Una cuchara",
+    "Una regla"
+   ],
+   "f": "Los pinceles finos de pelo de marta son muy apreciados por los acuarelistas."
+  },
+  "pt": {
+   "q": "Com o que um pintor espalha a tinta na tela?",
+   "c": [
+    "Um pente",
+    "Um pincel",
+    "Uma colher",
+    "Uma régua"
+   ],
+   "f": "Pincéis finos de pelo de marta são muito valorizados por aquarelistas."
+  },
+  "a": 1,
+  "image": null,
+  "level": 1
+ },
+ {
+  "fr": {
    "q": "Quelle princesse perd sa chaussure de verre en quittant le bal ?",
    "c": [
     "Blanche-Neige",
@@ -359,6 +414,61 @@
     "Spirou"
    ],
    "f": "Astérix foi criado em 1959 por Goscinny e Uderzo."
+  },
+  "a": 0,
+  "image": null,
+  "level": 2
+ },
+ {
+  "fr": {
+   "q": "Dans « Le Roi lion », quel animal est Simba ?",
+   "c": [
+    "Un lion",
+    "Un ours",
+    "Un loup",
+    "Un tigre"
+   ],
+   "f": "« Simba » signifie « lion » en swahili."
+  },
+  "en": {
+   "q": "In “The Lion King”, what animal is Simba?",
+   "c": [
+    "A lion",
+    "A bear",
+    "A wolf",
+    "A tiger"
+   ],
+   "f": "“Simba” means “lion” in Swahili."
+  },
+  "ar": {
+   "q": "في فيلم «الأسد الملك»، أي حيوان هو سيمبا؟",
+   "c": [
+    "أسد",
+    "دب",
+    "ذئب",
+    "نمر"
+   ],
+   "f": "كلمة «سيمبا» تعني «أسد» باللغة السواحلية."
+  },
+  "es": {
+   "q": "En «El rey león», ¿qué animal es Simba?",
+   "c": [
+    "Un león",
+    "Un oso",
+    "Un lobo",
+    "Un tigre"
+   ],
+   "f": "«Simba» significa «león» en suajili."
+  },
+  "pt": {
+   "q": "Em «O Rei Leão», que animal é Simba?",
+   "c": [
+    "Um leão",
+    "Um urso",
+    "Um lobo",
+    "Um tigre"
+   ],
+   "f": "«Simba» significa «leão» em suaíli."
   },
   "a": 0,
   "image": null,
@@ -571,6 +681,61 @@
  },
  {
   "fr": {
+   "q": "Quel genre de poisson est Nemo ?",
+   "c": [
+    "Un poisson-clown",
+    "Une raie",
+    "Un thon",
+    "Un requin"
+   ],
+   "f": "Les poissons-clowns vivent parmi les anémones de mer, qui les protègent."
+  },
+  "en": {
+   "q": "What kind of fish is Nemo?",
+   "c": [
+    "A clownfish",
+    "A ray",
+    "A tuna",
+    "A shark"
+   ],
+   "f": "Clownfish live among sea anemones, which protect them."
+  },
+  "ar": {
+   "q": "أي نوع من الأسماك هو نيمو؟",
+   "c": [
+    "سمكة المهرج",
+    "سمكة الراي",
+    "سمكة التونة",
+    "سمكة قرش"
+   ],
+   "f": "تعيش سمكة المهرج بين شقائق النعمان البحرية التي تحميها."
+  },
+  "es": {
+   "q": "¿Qué tipo de pez es Nemo?",
+   "c": [
+    "Un pez payaso",
+    "Una raya",
+    "Un atún",
+    "Un tiburón"
+   ],
+   "f": "Los peces payaso viven entre anémonas, que los protegen."
+  },
+  "pt": {
+   "q": "Que tipo de peixe é o Nemo?",
+   "c": [
+    "Um peixe-palhaço",
+    "Uma arraia",
+    "Um atum",
+    "Um tubarão"
+   ],
+   "f": "Os peixes-palhaço vivem entre anêmonas, que os protegem."
+  },
+  "a": 0,
+  "image": null,
+  "level": 3
+ },
+ {
+  "fr": {
    "q": "Dans quelle ville se trouve la tour Eiffel ?",
    "c": [
     "Rome",
@@ -766,6 +931,61 @@
    ]
   },
   "a": 3,
+  "image": null,
+  "level": 4
+ },
+ {
+  "fr": {
+   "q": "Qui sort de la lampe merveilleuse d'Aladdin ?",
+   "c": [
+    "Un génie",
+    "Un dragon",
+    "Une fée",
+    "Un géant"
+   ],
+   "f": "Aladdin est l'un des contes les plus célèbres associés aux « Mille et Une Nuits »."
+  },
+  "en": {
+   "q": "Who comes out of Aladdin's magic lamp?",
+   "c": [
+    "A genie",
+    "A dragon",
+    "A fairy",
+    "A giant"
+   ],
+   "f": "Aladdin is one of the best-known tales linked to “One Thousand and One Nights”."
+  },
+  "ar": {
+   "q": "من يخرج من مصباح علاء الدين السحري؟",
+   "c": [
+    "جنّي",
+    "تنين",
+    "جنية",
+    "عملاق"
+   ],
+   "f": "قصة علاء الدين من أشهر الحكايات المرتبطة بـ«ألف ليلة وليلة»."
+  },
+  "es": {
+   "q": "¿Quién sale de la lámpara maravillosa de Aladino?",
+   "c": [
+    "Un genio",
+    "Un dragón",
+    "Un hada",
+    "Un gigante"
+   ],
+   "f": "Aladino es uno de los cuentos más famosos asociados a «Las mil y una noches»."
+  },
+  "pt": {
+   "q": "Quem sai da lâmpada maravilhosa de Aladim?",
+   "c": [
+    "Um gênio",
+    "Um dragão",
+    "Uma fada",
+    "Um gigante"
+   ],
+   "f": "Aladim é um dos contos mais famosos associados a «As Mil e Uma Noites»."
+  },
+  "a": 0,
   "image": null,
   "level": 4
  },
@@ -971,6 +1191,61 @@
    ]
   },
   "a": 3,
+  "image": null,
+  "level": 5
+ },
+ {
+  "fr": {
+   "q": "Dans « La Reine des neiges », quel est le pouvoir d'Elsa ?",
+   "c": [
+    "Voler",
+    "Créer de la glace",
+    "Parler aux animaux",
+    "Devenir invisible"
+   ],
+   "f": "Le film s'inspire d'un conte d'Andersen."
+  },
+  "en": {
+   "q": "In “Frozen”, what is Elsa's power?",
+   "c": [
+    "Flying",
+    "Creating ice",
+    "Talking to animals",
+    "Turning invisible"
+   ],
+   "f": "The film was inspired by a tale by Andersen."
+  },
+  "ar": {
+   "q": "في فيلم «ملكة الثلج»، ما هي قدرة إلسا؟",
+   "c": [
+    "الطيران",
+    "صنع الجليد",
+    "التحدث مع الحيوانات",
+    "الاختفاء"
+   ],
+   "f": "استُلهم الفيلم من حكاية لأندرسن."
+  },
+  "es": {
+   "q": "En «Frozen», ¿cuál es el poder de Elsa?",
+   "c": [
+    "Volar",
+    "Crear hielo",
+    "Hablar con los animales",
+    "Volverse invisible"
+   ],
+   "f": "La película se inspira en un cuento de Andersen."
+  },
+  "pt": {
+   "q": "Em «Frozen», qual é o poder de Elsa?",
+   "c": [
+    "Voar",
+    "Criar gelo",
+    "Falar com animais",
+    "Ficar invisível"
+   ],
+   "f": "O filme foi inspirado em um conto de Andersen."
+  },
+  "a": 1,
   "image": null,
   "level": 5
  },
@@ -1606,6 +1881,61 @@
  },
  {
   "fr": {
+   "q": "Combien de couleurs cite-t-on traditionnellement dans l'arc-en-ciel ?",
+   "c": [
+    "7",
+    "10",
+    "5",
+    "3"
+   ],
+   "f": "C'est Newton qui a popularisé la liste des sept couleurs."
+  },
+  "en": {
+   "q": "How many colours are traditionally named in a rainbow?",
+   "c": [
+    "7",
+    "10",
+    "5",
+    "3"
+   ],
+   "f": "Newton popularised the list of seven colours."
+  },
+  "ar": {
+   "q": "كم عدد ألوان قوس قزح المتعارف عليها؟",
+   "c": [
+    "7",
+    "10",
+    "5",
+    "3"
+   ],
+   "f": "نيوتن هو من نشر قائمة الألوان السبعة."
+  },
+  "es": {
+   "q": "¿Cuántos colores se citan tradicionalmente en el arcoíris?",
+   "c": [
+    "7",
+    "10",
+    "5",
+    "3"
+   ],
+   "f": "Newton popularizó la lista de los siete colores."
+  },
+  "pt": {
+   "q": "Quantas cores são tradicionalmente citadas no arco-íris?",
+   "c": [
+    "7",
+    "10",
+    "5",
+    "3"
+   ],
+   "f": "Newton popularizou a lista das sete cores."
+  },
+  "a": 0,
+  "image": null,
+  "level": 8
+ },
+ {
+  "fr": {
    "q": "Dans quelle ville se trouve le Colisée ?",
    "c": [
     "Rome",
@@ -1809,6 +2139,61 @@
     "Edimburgo",
     "Paris"
    ]
+  },
+  "a": 0,
+  "image": null,
+  "level": 9
+ },
+ {
+  "fr": {
+   "q": "Dans quel fruit habite Bob l'éponge ?",
+   "c": [
+    "Un ananas",
+    "Une noix de coco",
+    "Une pomme",
+    "Une pastèque"
+   ],
+   "f": "Son créateur, Stephen Hillenburg, avait étudié la biologie marine."
+  },
+  "en": {
+   "q": "What fruit does SpongeBob live in?",
+   "c": [
+    "A pineapple",
+    "A coconut",
+    "An apple",
+    "A watermelon"
+   ],
+   "f": "His creator, Stephen Hillenburg, had studied marine biology."
+  },
+  "ar": {
+   "q": "داخل أي فاكهة يسكن سبونج بوب؟",
+   "c": [
+    "أناناس",
+    "جوز الهند",
+    "تفاحة",
+    "بطيخ"
+   ],
+   "f": "درس مبتكره ستيفن هيلنبرغ علم الأحياء البحرية."
+  },
+  "es": {
+   "q": "¿En qué fruta vive Bob Esponja?",
+   "c": [
+    "Una piña",
+    "Un coco",
+    "Una manzana",
+    "Una sandía"
+   ],
+   "f": "Su creador, Stephen Hillenburg, había estudiado biología marina."
+  },
+  "pt": {
+   "q": "Em que fruta mora o Bob Esponja?",
+   "c": [
+    "Um abacaxi",
+    "Um coco",
+    "Uma maçã",
+    "Uma melancia"
+   ],
+   "f": "Seu criador, Stephen Hillenburg, estudou biologia marinha."
   },
   "a": 0,
   "image": null,
@@ -2059,6 +2444,61 @@
     "Ré",
     "Si"
    ]
+  },
+  "a": 2,
+  "image": null,
+  "level": 10
+ },
+ {
+  "fr": {
+   "q": "Dans « Ratatouille », quel animal rêve de devenir grand cuisinier ?",
+   "c": [
+    "Un chien",
+    "Un chat",
+    "Un rat",
+    "Un lapin"
+   ],
+   "f": "La ratatouille est un plat de légumes originaire de Nice."
+  },
+  "en": {
+   "q": "In “Ratatouille”, which animal dreams of becoming a great chef?",
+   "c": [
+    "A dog",
+    "A cat",
+    "A rat",
+    "A rabbit"
+   ],
+   "f": "Ratatouille is a vegetable dish from Nice."
+  },
+  "ar": {
+   "q": "في فيلم «راتاتوي»، أي حيوان يحلم بأن يصبح طباخًا كبيرًا؟",
+   "c": [
+    "كلب",
+    "قط",
+    "فأر",
+    "أرنب"
+   ],
+   "f": "الراتاتوي طبق خضار أصله من مدينة نيس."
+  },
+  "es": {
+   "q": "En «Ratatouille», ¿qué animal sueña con ser un gran chef?",
+   "c": [
+    "Un perro",
+    "Un gato",
+    "Una rata",
+    "Un conejo"
+   ],
+   "f": "El ratatouille es un plato de verduras originario de Niza."
+  },
+  "pt": {
+   "q": "Em «Ratatouille», que animal sonha em ser um grande chef?",
+   "c": [
+    "Um cachorro",
+    "Um gato",
+    "Um rato",
+    "Um coelho"
+   ],
+   "f": "O ratatouille é um prato de legumes originário de Nice."
   },
   "a": 2,
   "image": null,
@@ -2455,6 +2895,61 @@
     "Westminster"
    ],
    "f": "A sua agulha ruiu no incêndio de abril de 2019."
+  },
+  "a": 2,
+  "image": null,
+  "level": 12
+ },
+ {
+  "fr": {
+   "q": "Dans quelle ville se dresse la tour Burj Khalifa ?",
+   "c": [
+    "Le Caire",
+    "Istanbul",
+    "Dubaï",
+    "Doha"
+   ],
+   "f": "Inaugurée en 2010, elle mesure 828 mètres."
+  },
+  "en": {
+   "q": "In which city does the Burj Khalifa stand?",
+   "c": [
+    "Cairo",
+    "Istanbul",
+    "Dubai",
+    "Doha"
+   ],
+   "f": "Opened in 2010, it is 828 metres tall."
+  },
+  "ar": {
+   "q": "في أي مدينة يقع برج خليفة؟",
+   "c": [
+    "القاهرة",
+    "إسطنبول",
+    "دبي",
+    "الدوحة"
+   ],
+   "f": "افتُتح عام 2010 ويبلغ ارتفاعه 828 مترًا."
+  },
+  "es": {
+   "q": "¿En qué ciudad se alza el Burj Khalifa?",
+   "c": [
+    "El Cairo",
+    "Estambul",
+    "Dubái",
+    "Doha"
+   ],
+   "f": "Inaugurado en 2010, mide 828 metros."
+  },
+  "pt": {
+   "q": "Em que cidade fica o Burj Khalifa?",
+   "c": [
+    "Cairo",
+    "Istambul",
+    "Dubai",
+    "Doha"
+   ],
+   "f": "Inaugurado em 2010, mede 828 metros."
   },
   "a": 2,
   "image": null,
@@ -2872,6 +3367,61 @@
    "f": "Os primeiros Óscares foram entregues em 1929."
   },
   "a": 0,
+  "image": null,
+  "level": 14
+ },
+ {
+  "fr": {
+   "q": "Quel instrument à clavier s'actionne avec un soufflet ?",
+   "c": [
+    "Le clavecin",
+    "Le célesta",
+    "L'accordéon",
+    "L'orgue électronique"
+   ],
+   "f": "Le premier brevet portant le nom « accordéon » date de 1829, à Vienne."
+  },
+  "en": {
+   "q": "Which keyboard instrument is powered by bellows you squeeze?",
+   "c": [
+    "The harpsichord",
+    "The celesta",
+    "The accordion",
+    "The electronic organ"
+   ],
+   "f": "The first patent using the name “accordion” was filed in Vienna in 1829."
+  },
+  "ar": {
+   "q": "أي آلة ذات مفاتيح تعمل بمنفاخ يُضغط باليدين؟",
+   "c": [
+    "الهاربسيكورد",
+    "السيليستا",
+    "الأكورديون",
+    "الأورغن الإلكتروني"
+   ],
+   "f": "سُجلت أول براءة تحمل اسم «أكورديون» في فيينا عام 1829."
+  },
+  "es": {
+   "q": "¿Qué instrumento de teclado funciona con un fuelle?",
+   "c": [
+    "El clavecín",
+    "La celesta",
+    "El acordeón",
+    "El órgano electrónico"
+   ],
+   "f": "La primera patente con el nombre «acordeón» se registró en Viena en 1829."
+  },
+  "pt": {
+   "q": "Que instrumento de teclas funciona com um fole?",
+   "c": [
+    "O cravo",
+    "A celesta",
+    "O acordeão",
+    "O órgão eletrônico"
+   ],
+   "f": "A primeira patente com o nome «acordeão» foi registrada em Viena em 1829."
+  },
+  "a": 2,
   "image": null,
   "level": 14
  },
@@ -3722,6 +4272,61 @@
    "f": "بدأ ليوناردو العمل عليها نحو عام 1503."
   },
   "a": 1,
+  "image": null,
+  "level": 18
+ },
+ {
+  "fr": {
+   "q": "Quel auteur français a publié « Cendrillon » et « Le Chat botté » en 1697 ?",
+   "c": [
+    "Charles Perrault",
+    "Jules Verne",
+    "Victor Hugo",
+    "Jean de La Fontaine"
+   ],
+   "f": "Son recueil est connu sous le nom de « Contes de ma mère l'Oye »."
+  },
+  "en": {
+   "q": "Which French author published “Cinderella” and “Puss in Boots” in 1697?",
+   "c": [
+    "Charles Perrault",
+    "Jules Verne",
+    "Victor Hugo",
+    "Jean de La Fontaine"
+   ],
+   "f": "His collection is known as “Tales of Mother Goose”."
+  },
+  "ar": {
+   "q": "أي كاتب فرنسي نشر «سندريلا» و«القط ذو الحذاء» عام 1697؟",
+   "c": [
+    "شارل بيرو",
+    "جول فيرن",
+    "فيكتور هوغو",
+    "جان دو لافونتين"
+   ],
+   "f": "تُعرف مجموعته باسم «حكايات أمي الإوزة»."
+  },
+  "es": {
+   "q": "¿Qué autor francés publicó «Cenicienta» y «El gato con botas» en 1697?",
+   "c": [
+    "Charles Perrault",
+    "Julio Verne",
+    "Victor Hugo",
+    "Jean de La Fontaine"
+   ],
+   "f": "Su colección se conoce como «Cuentos de mamá Oca»."
+  },
+  "pt": {
+   "q": "Que autor francês publicou «Cinderela» e «O Gato de Botas» em 1697?",
+   "c": [
+    "Charles Perrault",
+    "Júlio Verne",
+    "Victor Hugo",
+    "Jean de La Fontaine"
+   ],
+   "f": "Sua coletânea é conhecida como «Contos da Mamãe Gansa»."
+  },
+  "a": 0,
   "image": null,
   "level": 18
  },
@@ -4604,6 +5209,61 @@
    ],
    "f": "O ukulele nasceu no Havai a partir de um pequeno instrumento português."
   }
+ },
+ {
+  "fr": {
+   "q": "Quel acteur incarne Indiana Jones ?",
+   "c": [
+    "Mel Gibson",
+    "Tom Cruise",
+    "Sean Penn",
+    "Harrison Ford"
+   ],
+   "f": "Harrison Ford jouait aussi Han Solo dans « Star Wars »."
+  },
+  "en": {
+   "q": "Which actor plays Indiana Jones?",
+   "c": [
+    "Mel Gibson",
+    "Tom Cruise",
+    "Sean Penn",
+    "Harrison Ford"
+   ],
+   "f": "Harrison Ford also played Han Solo in “Star Wars”."
+  },
+  "ar": {
+   "q": "أي ممثل يجسد شخصية إنديانا جونز؟",
+   "c": [
+    "ميل غيبسون",
+    "توم كروز",
+    "شون بن",
+    "هاريسون فورد"
+   ],
+   "f": "أدى هاريسون فورد أيضًا دور هان سولو في «حرب النجوم»."
+  },
+  "es": {
+   "q": "¿Qué actor interpreta a Indiana Jones?",
+   "c": [
+    "Mel Gibson",
+    "Tom Cruise",
+    "Sean Penn",
+    "Harrison Ford"
+   ],
+   "f": "Harrison Ford también interpretó a Han Solo en «Star Wars»."
+  },
+  "pt": {
+   "q": "Que ator interpreta Indiana Jones?",
+   "c": [
+    "Mel Gibson",
+    "Tom Cruise",
+    "Sean Penn",
+    "Harrison Ford"
+   ],
+   "f": "Harrison Ford também viveu Han Solo em «Star Wars»."
+  },
+  "a": 3,
+  "image": null,
+  "level": 22
  },
  {
   "image": null,
@@ -5970,6 +6630,61 @@
  },
  {
   "fr": {
+   "q": "Quel acteur joue Neo dans « Matrix » ?",
+   "c": [
+    "Will Smith",
+    "Brad Pitt",
+    "Keanu Reeves",
+    "Nicolas Cage"
+   ],
+   "f": "Will Smith a refusé ce rôle."
+  },
+  "en": {
+   "q": "Which actor plays Neo in “The Matrix”?",
+   "c": [
+    "Will Smith",
+    "Brad Pitt",
+    "Keanu Reeves",
+    "Nicolas Cage"
+   ],
+   "f": "Will Smith turned the role down."
+  },
+  "ar": {
+   "q": "أي ممثل أدى دور نيو في فيلم «ماتريكس»؟",
+   "c": [
+    "ويل سميث",
+    "براد بيت",
+    "كيانو ريفز",
+    "نيكولاس كيج"
+   ],
+   "f": "رفض ويل سميث هذا الدور."
+  },
+  "es": {
+   "q": "¿Qué actor interpreta a Neo en «Matrix»?",
+   "c": [
+    "Will Smith",
+    "Brad Pitt",
+    "Keanu Reeves",
+    "Nicolas Cage"
+   ],
+   "f": "Will Smith rechazó el papel."
+  },
+  "pt": {
+   "q": "Que ator interpreta Neo em «Matrix»?",
+   "c": [
+    "Will Smith",
+    "Brad Pitt",
+    "Keanu Reeves",
+    "Nicolas Cage"
+   ],
+   "f": "Will Smith recusou o papel."
+  },
+  "a": 2,
+  "image": null,
+  "level": 28
+ },
+ {
+  "fr": {
    "q": "Quel peintre impressionniste est célèbre pour ses danseuses de ballet ?",
    "c": [
     "Edgar Degas",
@@ -6448,6 +7163,61 @@
    ],
    "f": "A cidadela data do século XV."
   }
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Le Livre de la jungle » ?",
+   "c": [
+    "Mark Twain",
+    "Rudyard Kipling",
+    "Roald Dahl",
+    "Jack London"
+   ],
+   "f": "Kipling a reçu le prix Nobel de littérature en 1907."
+  },
+  "en": {
+   "q": "Who wrote “The Jungle Book”?",
+   "c": [
+    "Mark Twain",
+    "Rudyard Kipling",
+    "Roald Dahl",
+    "Jack London"
+   ],
+   "f": "Kipling received the Nobel Prize in Literature in 1907."
+  },
+  "ar": {
+   "q": "من كتب «كتاب الأدغال»؟",
+   "c": [
+    "مارك توين",
+    "روديارد كبلنغ",
+    "رولد دال",
+    "جاك لندن"
+   ],
+   "f": "نال كبلنغ جائزة نوبل للآداب عام 1907."
+  },
+  "es": {
+   "q": "¿Quién escribió «El libro de la selva»?",
+   "c": [
+    "Mark Twain",
+    "Rudyard Kipling",
+    "Roald Dahl",
+    "Jack London"
+   ],
+   "f": "Kipling recibió el Premio Nobel de Literatura en 1907."
+  },
+  "pt": {
+   "q": "Quem escreveu «O Livro da Selva»?",
+   "c": [
+    "Mark Twain",
+    "Rudyard Kipling",
+    "Roald Dahl",
+    "Jack London"
+   ],
+   "f": "Kipling recebeu o Nobel de Literatura em 1907."
+  },
+  "a": 1,
+  "image": null,
+  "level": 30
  },
  {
   "image": null,
@@ -7634,6 +8404,61 @@
   }
  },
  {
+  "fr": {
+   "q": "Qui a écrit le roman « 1984 » ?",
+   "c": [
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley",
+    "George Orwell"
+   ],
+   "f": "C'est de ce roman que vient l'expression « Big Brother »."
+  },
+  "en": {
+   "q": "Who wrote the novel “1984”?",
+   "c": [
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley",
+    "George Orwell"
+   ],
+   "f": "The phrase “Big Brother” comes from this novel."
+  },
+  "ar": {
+   "q": "من كتب رواية «1984»؟",
+   "c": [
+    "راي برادبري",
+    "هربرت جورج ويلز",
+    "ألدوس هكسلي",
+    "جورج أورويل"
+   ],
+   "f": "من هذه الرواية جاءت عبارة «الأخ الأكبر»."
+  },
+  "es": {
+   "q": "¿Quién escribió la novela «1984»?",
+   "c": [
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley",
+    "George Orwell"
+   ],
+   "f": "De esta novela procede la expresión «Gran Hermano»."
+  },
+  "pt": {
+   "q": "Quem escreveu o romance «1984»?",
+   "c": [
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley",
+    "George Orwell"
+   ],
+   "f": "É desse romance que vem a expressão «Grande Irmão»."
+  },
+  "a": 3,
+  "image": null,
+  "level": 35
+ },
+ {
   "image": null,
   "level": 36,
   "a": 0,
@@ -8402,6 +9227,61 @@
   "level": 38
  },
  {
+  "fr": {
+   "q": "Dans quelle ville se trouve le musée du Prado ?",
+   "c": [
+    "Madrid",
+    "Séville",
+    "Barcelone",
+    "Lisbonne"
+   ],
+   "f": "Le musée a ouvert ses portes en 1819."
+  },
+  "en": {
+   "q": "In which city is the Prado Museum?",
+   "c": [
+    "Madrid",
+    "Seville",
+    "Barcelona",
+    "Lisbon"
+   ],
+   "f": "The museum opened in 1819."
+  },
+  "ar": {
+   "q": "في أي مدينة يقع متحف برادو؟",
+   "c": [
+    "مدريد",
+    "إشبيلية",
+    "برشلونة",
+    "لشبونة"
+   ],
+   "f": "فتح المتحف أبوابه عام 1819."
+  },
+  "es": {
+   "q": "¿En qué ciudad está el Museo del Prado?",
+   "c": [
+    "Madrid",
+    "Sevilla",
+    "Barcelona",
+    "Lisboa"
+   ],
+   "f": "El museo abrió sus puertas en 1819."
+  },
+  "pt": {
+   "q": "Em que cidade fica o Museu do Prado?",
+   "c": [
+    "Madri",
+    "Sevilha",
+    "Barcelona",
+    "Lisboa"
+   ],
+   "f": "O museu abriu suas portas em 1819."
+  },
+  "a": 0,
+  "image": null,
+  "level": 38
+ },
+ {
   "en": {
    "q": "Which small wooden clappers do flamenco dancers click in their hands?",
    "c": [
@@ -8803,6 +9683,116 @@
    ]
   },
   "a": 1,
+  "image": null,
+  "level": 40
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Frankenstein » ?",
+   "c": [
+    "Agatha Christie",
+    "Mary Shelley",
+    "Emily Brontë",
+    "Virginia Woolf"
+   ],
+   "f": "Frankenstein est le nom du savant, pas celui de la créature."
+  },
+  "en": {
+   "q": "Who wrote “Frankenstein”?",
+   "c": [
+    "Agatha Christie",
+    "Mary Shelley",
+    "Emily Brontë",
+    "Virginia Woolf"
+   ],
+   "f": "Frankenstein is the scientist's name, not the creature's."
+  },
+  "ar": {
+   "q": "من كتبت رواية «فرانكنشتاين»؟",
+   "c": [
+    "أغاثا كريستي",
+    "ماري شيلي",
+    "إميلي برونتي",
+    "فرجينيا وولف"
+   ],
+   "f": "فرانكنشتاين هو اسم العالِم وليس اسم المخلوق."
+  },
+  "es": {
+   "q": "¿Quién escribió «Frankenstein»?",
+   "c": [
+    "Agatha Christie",
+    "Mary Shelley",
+    "Emily Brontë",
+    "Virginia Woolf"
+   ],
+   "f": "Frankenstein es el nombre del científico, no de la criatura."
+  },
+  "pt": {
+   "q": "Quem escreveu «Frankenstein»?",
+   "c": [
+    "Agatha Christie",
+    "Mary Shelley",
+    "Emily Brontë",
+    "Virginia Woolf"
+   ],
+   "f": "Frankenstein é o nome do cientista, não da criatura."
+  },
+  "a": 1,
+  "image": null,
+  "level": 40
+ },
+ {
+  "fr": {
+   "q": "Quel réalisateur japonais a signé « Mon voisin Totoro » ?",
+   "c": [
+    "Hayao Miyazaki",
+    "Makoto Shinkai",
+    "Satoshi Kon",
+    "Isao Takahata"
+   ],
+   "f": "Totoro est devenu l'emblème du studio Ghibli."
+  },
+  "en": {
+   "q": "Which Japanese director made “My Neighbor Totoro”?",
+   "c": [
+    "Hayao Miyazaki",
+    "Makoto Shinkai",
+    "Satoshi Kon",
+    "Isao Takahata"
+   ],
+   "f": "Totoro became the emblem of Studio Ghibli."
+  },
+  "ar": {
+   "q": "أي مخرج ياباني أخرج «جاري توتورو»؟",
+   "c": [
+    "هاياو ميازاكي",
+    "ماكوتو شينكاي",
+    "ساتوشي كون",
+    "إيساو تاكاهاتا"
+   ],
+   "f": "أصبح توتورو شعار استوديو جيبلي."
+  },
+  "es": {
+   "q": "¿Qué director japonés realizó «Mi vecino Totoro»?",
+   "c": [
+    "Hayao Miyazaki",
+    "Makoto Shinkai",
+    "Satoshi Kon",
+    "Isao Takahata"
+   ],
+   "f": "Totoro se convirtió en el emblema del Studio Ghibli."
+  },
+  "pt": {
+   "q": "Que diretor japonês fez «Meu Amigo Totoro»?",
+   "c": [
+    "Hayao Miyazaki",
+    "Makoto Shinkai",
+    "Satoshi Kon",
+    "Isao Takahata"
+   ],
+   "f": "Totoro tornou-se o símbolo do Studio Ghibli."
+  },
+  "a": 0,
   "image": null,
   "level": 40
  },
@@ -9227,6 +10217,61 @@
   "level": 42
  },
  {
+  "fr": {
+   "q": "Quelle actrice joue le rôle-titre du film « Amélie » (2001) ?",
+   "c": [
+    "Juliette Binoche",
+    "Sophie Marceau",
+    "Marion Cotillard",
+    "Audrey Tautou"
+   ],
+   "f": "De nombreuses scènes ont été tournées à Montmartre."
+  },
+  "en": {
+   "q": "Which actress plays the title role in “Amélie” (2001)?",
+   "c": [
+    "Juliette Binoche",
+    "Sophie Marceau",
+    "Marion Cotillard",
+    "Audrey Tautou"
+   ],
+   "f": "Many scenes were filmed in Montmartre."
+  },
+  "ar": {
+   "q": "أي ممثلة أدت دور البطولة في فيلم «أميلي» (2001)؟",
+   "c": [
+    "جولييت بينوش",
+    "صوفي مارسو",
+    "ماريون كوتيار",
+    "أودري توتو"
+   ],
+   "f": "صُوّرت مشاهد كثيرة منه في حي مونمارتر."
+  },
+  "es": {
+   "q": "¿Qué actriz protagoniza «Amélie» (2001)?",
+   "c": [
+    "Juliette Binoche",
+    "Sophie Marceau",
+    "Marion Cotillard",
+    "Audrey Tautou"
+   ],
+   "f": "Muchas escenas se rodaron en Montmartre."
+  },
+  "pt": {
+   "q": "Que atriz protagoniza «Amélie» (2001)?",
+   "c": [
+    "Juliette Binoche",
+    "Sophie Marceau",
+    "Marion Cotillard",
+    "Audrey Tautou"
+   ],
+   "f": "Muitas cenas foram filmadas em Montmartre."
+  },
+  "a": 3,
+  "image": null,
+  "level": 42
+ },
+ {
   "en": {
    "q": "Who wrote the Russian novel 'War and Peace'?",
    "c": [
@@ -9627,6 +10672,61 @@
   "level": 44
  },
  {
+  "fr": {
+   "q": "Quel écrivain irlandais est l'auteur de « Dracula » ?",
+   "c": [
+    "Jonathan Swift",
+    "Bram Stoker",
+    "Samuel Beckett",
+    "James Joyce"
+   ],
+   "f": "Le roman est paru en 1897."
+  },
+  "en": {
+   "q": "Which Irish writer is the author of “Dracula”?",
+   "c": [
+    "Jonathan Swift",
+    "Bram Stoker",
+    "Samuel Beckett",
+    "James Joyce"
+   ],
+   "f": "The novel was published in 1897."
+  },
+  "ar": {
+   "q": "أي كاتب أيرلندي ألّف رواية «دراكولا»؟",
+   "c": [
+    "جوناثان سويفت",
+    "برام ستوكر",
+    "صمويل بيكيت",
+    "جيمس جويس"
+   ],
+   "f": "صدرت الرواية عام 1897."
+  },
+  "es": {
+   "q": "¿Qué escritor irlandés es el autor de «Drácula»?",
+   "c": [
+    "Jonathan Swift",
+    "Bram Stoker",
+    "Samuel Beckett",
+    "James Joyce"
+   ],
+   "f": "La novela se publicó en 1897."
+  },
+  "pt": {
+   "q": "Que escritor irlandês é o autor de «Drácula»?",
+   "c": [
+    "Jonathan Swift",
+    "Bram Stoker",
+    "Samuel Beckett",
+    "James Joyce"
+   ],
+   "f": "O romance foi publicado em 1897."
+  },
+  "a": 1,
+  "image": null,
+  "level": 44
+ },
+ {
   "image": null,
   "level": 45,
   "a": 0,
@@ -9845,6 +10945,61 @@
    ],
    "f": "Há quase 900."
   }
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « La Divine Comédie » ?",
+   "c": [
+    "Virgile",
+    "Boccace",
+    "Dante Alighieri",
+    "Pétrarque"
+   ],
+   "f": "L'œuvre traverse l'Enfer, le Purgatoire et le Paradis."
+  },
+  "en": {
+   "q": "Who wrote “The Divine Comedy”?",
+   "c": [
+    "Virgil",
+    "Boccaccio",
+    "Dante Alighieri",
+    "Petrarch"
+   ],
+   "f": "The work journeys through Hell, Purgatory and Paradise."
+  },
+  "ar": {
+   "q": "من كتب «الكوميديا الإلهية»؟",
+   "c": [
+    "فرجيل",
+    "بوكاتشيو",
+    "دانتي أليغييري",
+    "بترارك"
+   ],
+   "f": "يعبر العمل الجحيم والمطهر والفردوس."
+  },
+  "es": {
+   "q": "¿Quién escribió «La Divina Comedia»?",
+   "c": [
+    "Virgilio",
+    "Boccaccio",
+    "Dante Alighieri",
+    "Petrarca"
+   ],
+   "f": "La obra recorre el Infierno, el Purgatorio y el Paraíso."
+  },
+  "pt": {
+   "q": "Quem escreveu «A Divina Comédia»?",
+   "c": [
+    "Virgílio",
+    "Boccaccio",
+    "Dante Alighieri",
+    "Petrarca"
+   ],
+   "f": "A obra percorre o Inferno, o Purgatório e o Paraíso."
+  },
+  "a": 2,
+  "image": null,
+  "level": 45
  },
  {
   "image": null,
@@ -10120,6 +11275,61 @@
    ],
    "f": "Este bailado estreou em 1892 em São Petersburgo."
   }
+ },
+ {
+  "fr": {
+   "q": "Dans quelle ville se trouve le musée de l'Ermitage ?",
+   "c": [
+    "Vienne",
+    "Varsovie",
+    "Moscou",
+    "Saint-Pétersbourg"
+   ],
+   "f": "Ses collections ont débuté avec les achats de Catherine II."
+  },
+  "en": {
+   "q": "In which city is the Hermitage Museum?",
+   "c": [
+    "Vienna",
+    "Warsaw",
+    "Moscow",
+    "Saint Petersburg"
+   ],
+   "f": "Its collections began with Catherine the Great's purchases."
+  },
+  "ar": {
+   "q": "في أي مدينة يقع متحف الإرميتاج؟",
+   "c": [
+    "فيينا",
+    "وارسو",
+    "موسكو",
+    "سانت بطرسبرغ"
+   ],
+   "f": "بدأت مجموعاته بمشتريات كاترين الثانية."
+  },
+  "es": {
+   "q": "¿En qué ciudad está el Museo del Hermitage?",
+   "c": [
+    "Viena",
+    "Varsovia",
+    "Moscú",
+    "San Petersburgo"
+   ],
+   "f": "Sus colecciones comenzaron con las compras de Catalina II."
+  },
+  "pt": {
+   "q": "Em que cidade fica o Museu Hermitage?",
+   "c": [
+    "Viena",
+    "Varsóvia",
+    "Moscou",
+    "São Petersburgo"
+   ],
+   "f": "Suas coleções começaram com as compras de Catarina II."
+  },
+  "a": 3,
+  "image": null,
+  "level": 46
  },
  {
   "image": null,
@@ -10536,6 +11746,61 @@
    "word": "TELA",
    "f": "A pintura a óleo sobre tela generalizou-se no século XVI."
   }
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Le Vieil Homme et la Mer » ?",
+   "c": [
+    "Herman Melville",
+    "William Faulkner",
+    "John Steinbeck",
+    "Ernest Hemingway"
+   ],
+   "f": "Hemingway a reçu le prix Nobel en 1954."
+  },
+  "en": {
+   "q": "Who wrote “The Old Man and the Sea”?",
+   "c": [
+    "Herman Melville",
+    "William Faulkner",
+    "John Steinbeck",
+    "Ernest Hemingway"
+   ],
+   "f": "Hemingway received the Nobel Prize in 1954."
+  },
+  "ar": {
+   "q": "من كتب «الشيخ والبحر»؟",
+   "c": [
+    "هرمان ملفيل",
+    "ويليام فوكنر",
+    "جون ستاينبك",
+    "إرنست همنغواي"
+   ],
+   "f": "نال همنغواي جائزة نوبل عام 1954."
+  },
+  "es": {
+   "q": "¿Quién escribió «El viejo y el mar»?",
+   "c": [
+    "Herman Melville",
+    "William Faulkner",
+    "John Steinbeck",
+    "Ernest Hemingway"
+   ],
+   "f": "Hemingway recibió el Premio Nobel en 1954."
+  },
+  "pt": {
+   "q": "Quem escreveu «O Velho e o Mar»?",
+   "c": [
+    "Herman Melville",
+    "William Faulkner",
+    "John Steinbeck",
+    "Ernest Hemingway"
+   ],
+   "f": "Hemingway recebeu o Nobel em 1954."
+  },
+  "a": 3,
+  "image": null,
+  "level": 48
  },
  {
   "image": null,
@@ -10985,6 +12250,116 @@
   }
  },
  {
+  "fr": {
+   "q": "Dans quelle ville se trouve le Rijksmuseum ?",
+   "c": [
+    "Copenhague",
+    "Rotterdam",
+    "Amsterdam",
+    "Bruxelles"
+   ],
+   "f": "On y admire « La Ronde de nuit » de Rembrandt."
+  },
+  "en": {
+   "q": "In which city is the Rijksmuseum?",
+   "c": [
+    "Copenhagen",
+    "Rotterdam",
+    "Amsterdam",
+    "Brussels"
+   ],
+   "f": "Rembrandt's “The Night Watch” hangs there."
+  },
+  "ar": {
+   "q": "في أي مدينة يقع متحف رايكس؟",
+   "c": [
+    "كوبنهاغن",
+    "روتردام",
+    "أمستردام",
+    "بروكسل"
+   ],
+   "f": "يضم لوحة «دورية الليل» لرامبرانت."
+  },
+  "es": {
+   "q": "¿En qué ciudad está el Rijksmuseum?",
+   "c": [
+    "Copenhague",
+    "Róterdam",
+    "Ámsterdam",
+    "Bruselas"
+   ],
+   "f": "Allí se expone «La ronda de noche» de Rembrandt."
+  },
+  "pt": {
+   "q": "Em que cidade fica o Rijksmuseum?",
+   "c": [
+    "Copenhague",
+    "Roterdã",
+    "Amsterdã",
+    "Bruxelas"
+   ],
+   "f": "Lá está «A Ronda Noturna», de Rembrandt."
+  },
+  "a": 2,
+  "image": null,
+  "level": 50
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « La Métamorphose » ?",
+   "c": [
+    "Hermann Hesse",
+    "Franz Kafka",
+    "Stefan Zweig",
+    "Thomas Mann"
+   ],
+   "f": "Le héros, Gregor Samsa, se réveille transformé en insecte."
+  },
+  "en": {
+   "q": "Who wrote “The Metamorphosis”?",
+   "c": [
+    "Hermann Hesse",
+    "Franz Kafka",
+    "Stefan Zweig",
+    "Thomas Mann"
+   ],
+   "f": "Its hero, Gregor Samsa, wakes up transformed into an insect."
+  },
+  "ar": {
+   "q": "من كتب «المسخ»؟",
+   "c": [
+    "هرمان هيسه",
+    "فرانز كافكا",
+    "ستيفان زفايغ",
+    "توماس مان"
+   ],
+   "f": "يستيقظ بطلها غريغور سامسا وقد تحول إلى حشرة."
+  },
+  "es": {
+   "q": "¿Quién escribió «La metamorfosis»?",
+   "c": [
+    "Hermann Hesse",
+    "Franz Kafka",
+    "Stefan Zweig",
+    "Thomas Mann"
+   ],
+   "f": "Su protagonista, Gregor Samsa, despierta convertido en insecto."
+  },
+  "pt": {
+   "q": "Quem escreveu «A Metamorfose»?",
+   "c": [
+    "Hermann Hesse",
+    "Franz Kafka",
+    "Stefan Zweig",
+    "Thomas Mann"
+   ],
+   "f": "O protagonista, Gregor Samsa, acorda transformado em inseto."
+  },
+  "a": 1,
+  "image": null,
+  "level": 50
+ },
+ {
   "image": null,
   "level": 51,
   "a": 0,
@@ -11374,6 +12749,61 @@
    "f": "هي جزء من سلسلة هوكوساي «ست وثلاثون مشهدًا لجبل فوجي»."
   },
   "a": 0,
+  "image": null,
+  "level": 52
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Moby Dick » ?",
+   "c": [
+    "Joseph Conrad",
+    "Robert Louis Stevenson",
+    "Herman Melville",
+    "Edgar Allan Poe"
+   ],
+   "f": "Moby Dick est un grand cachalot blanc."
+  },
+  "en": {
+   "q": "Who wrote “Moby-Dick”?",
+   "c": [
+    "Joseph Conrad",
+    "Robert Louis Stevenson",
+    "Herman Melville",
+    "Edgar Allan Poe"
+   ],
+   "f": "Moby Dick is a great white sperm whale."
+  },
+  "ar": {
+   "q": "من كتب «موبي ديك»؟",
+   "c": [
+    "جوزيف كونراد",
+    "روبرت لويس ستيفنسون",
+    "هرمان ملفيل",
+    "إدغار آلان بو"
+   ],
+   "f": "موبي ديك حوت عنبر أبيض ضخم."
+  },
+  "es": {
+   "q": "¿Quién escribió «Moby Dick»?",
+   "c": [
+    "Joseph Conrad",
+    "Robert Louis Stevenson",
+    "Herman Melville",
+    "Edgar Allan Poe"
+   ],
+   "f": "Moby Dick es un gran cachalote blanco."
+  },
+  "pt": {
+   "q": "Quem escreveu «Moby Dick»?",
+   "c": [
+    "Joseph Conrad",
+    "Robert Louis Stevenson",
+    "Herman Melville",
+    "Edgar Allan Poe"
+   ],
+   "f": "Moby Dick é um grande cachalote branco."
+  },
+  "a": 2,
   "image": null,
   "level": 52
  },
@@ -12038,6 +13468,61 @@
   "level": 55
  },
  {
+  "fr": {
+   "q": "Quel poète est l'auteur des « Fleurs du mal » ?",
+   "c": [
+    "Stéphane Mallarmé",
+    "Arthur Rimbaud",
+    "Charles Baudelaire",
+    "Paul Verlaine"
+   ],
+   "f": "Le recueil, paru en 1857, a valu un procès à son auteur."
+  },
+  "en": {
+   "q": "Which poet wrote “The Flowers of Evil”?",
+   "c": [
+    "Stéphane Mallarmé",
+    "Arthur Rimbaud",
+    "Charles Baudelaire",
+    "Paul Verlaine"
+   ],
+   "f": "Published in 1857, the book led to its author being prosecuted."
+  },
+  "ar": {
+   "q": "أي شاعر ألّف ديوان «أزهار الشر»؟",
+   "c": [
+    "ستيفان مالارميه",
+    "آرثر رامبو",
+    "شارل بودلير",
+    "بول فرلين"
+   ],
+   "f": "صدر الديوان عام 1857 وحوكم صاحبه بسببه."
+  },
+  "es": {
+   "q": "¿Qué poeta escribió «Las flores del mal»?",
+   "c": [
+    "Stéphane Mallarmé",
+    "Arthur Rimbaud",
+    "Charles Baudelaire",
+    "Paul Verlaine"
+   ],
+   "f": "Publicado en 1857, el libro llevó a juicio a su autor."
+  },
+  "pt": {
+   "q": "Que poeta escreveu «As Flores do Mal»?",
+   "c": [
+    "Stéphane Mallarmé",
+    "Arthur Rimbaud",
+    "Charles Baudelaire",
+    "Paul Verlaine"
+   ],
+   "f": "Publicado em 1857, o livro levou seu autor a julgamento."
+  },
+  "a": 2,
+  "image": null,
+  "level": 55
+ },
+ {
   "en": {
    "q": "Which Lebanese-American poet wrote 'The Prophet'?",
    "c": [
@@ -12234,6 +13719,61 @@
    ]
   },
   "a": 2,
+  "image": null,
+  "level": 56
+ },
+ {
+  "fr": {
+   "q": "Quel réalisateur a signé « Gladiator » (2000) ?",
+   "c": [
+    "Ron Howard",
+    "Oliver Stone",
+    "Michael Mann",
+    "Ridley Scott"
+   ],
+   "f": "Il avait déjà réalisé « Alien » et « Blade Runner »."
+  },
+  "en": {
+   "q": "Who directed “Gladiator” (2000)?",
+   "c": [
+    "Ron Howard",
+    "Oliver Stone",
+    "Michael Mann",
+    "Ridley Scott"
+   ],
+   "f": "He had already made “Alien” and “Blade Runner”."
+  },
+  "ar": {
+   "q": "من أخرج فيلم «المصارع» (2000)؟",
+   "c": [
+    "رون هوارد",
+    "أوليفر ستون",
+    "مايكل مان",
+    "ريدلي سكوت"
+   ],
+   "f": "سبق له أن أخرج «إليين» و«بليد رانر»."
+  },
+  "es": {
+   "q": "¿Quién dirigió «Gladiator» (2000)?",
+   "c": [
+    "Ron Howard",
+    "Oliver Stone",
+    "Michael Mann",
+    "Ridley Scott"
+   ],
+   "f": "Ya había dirigido «Alien» y «Blade Runner»."
+  },
+  "pt": {
+   "q": "Quem dirigiu «Gladiador» (2000)?",
+   "c": [
+    "Ron Howard",
+    "Oliver Stone",
+    "Michael Mann",
+    "Ridley Scott"
+   ],
+   "f": "Ele já havia dirigido «Alien» e «Blade Runner»."
+  },
+  "a": 3,
   "image": null,
   "level": 56
  },
@@ -12644,6 +14184,61 @@
    ]
   },
   "a": 0,
+  "image": null,
+  "level": 58
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Madame Bovary » ?",
+   "c": [
+    "Stendhal",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert"
+   ],
+   "f": "Le roman a fait l'objet d'un procès en 1857."
+  },
+  "en": {
+   "q": "Who wrote “Madame Bovary”?",
+   "c": [
+    "Stendhal",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert"
+   ],
+   "f": "The novel was put on trial in 1857."
+  },
+  "ar": {
+   "q": "من كتب «مدام بوفاري»؟",
+   "c": [
+    "ستندال",
+    "إميل زولا",
+    "أونوريه دو بلزاك",
+    "غوستاف فلوبير"
+   ],
+   "f": "حوكمت الرواية عام 1857."
+  },
+  "es": {
+   "q": "¿Quién escribió «Madame Bovary»?",
+   "c": [
+    "Stendhal",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert"
+   ],
+   "f": "La novela fue llevada a juicio en 1857."
+  },
+  "pt": {
+   "q": "Quem escreveu «Madame Bovary»?",
+   "c": [
+    "Stendhal",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert"
+   ],
+   "f": "O romance foi levado a julgamento em 1857."
+  },
+  "a": 3,
   "image": null,
   "level": 58
  },
@@ -13059,6 +14654,61 @@
    ]
   },
   "a": 1,
+  "image": null,
+  "level": 60
+ },
+ {
+  "fr": {
+   "q": "Quel auteur allemand a écrit « Faust » ?",
+   "c": [
+    "Heine",
+    "Brecht",
+    "Schiller",
+    "Goethe"
+   ],
+   "f": "Goethe a travaillé sur cette œuvre pendant une soixantaine d'années."
+  },
+  "en": {
+   "q": "Which German author wrote “Faust”?",
+   "c": [
+    "Heine",
+    "Brecht",
+    "Schiller",
+    "Goethe"
+   ],
+   "f": "Goethe worked on it for about sixty years."
+  },
+  "ar": {
+   "q": "أي أديب ألماني كتب «فاوست»؟",
+   "c": [
+    "هاينه",
+    "بريشت",
+    "شيلر",
+    "غوته"
+   ],
+   "f": "اشتغل غوته على هذا العمل نحو ستين عامًا."
+  },
+  "es": {
+   "q": "¿Qué autor alemán escribió «Fausto»?",
+   "c": [
+    "Heine",
+    "Brecht",
+    "Schiller",
+    "Goethe"
+   ],
+   "f": "Goethe trabajó en la obra unos sesenta años."
+  },
+  "pt": {
+   "q": "Que autor alemão escreveu «Fausto»?",
+   "c": [
+    "Heine",
+    "Brecht",
+    "Schiller",
+    "Goethe"
+   ],
+   "f": "Goethe trabalhou na obra por cerca de sessenta anos."
+  },
+  "a": 3,
   "image": null,
   "level": 60
  },
@@ -13481,6 +15131,61 @@
    ],
    "f": "Era uma das sete maravilhas do mundo antigo."
   }
+ },
+ {
+  "fr": {
+   "q": "Qui a composé l'opéra « Le Barbier de Séville » (1816) ?",
+   "c": [
+    "Donizetti",
+    "Rossini",
+    "Bellini",
+    "Verdi"
+   ],
+   "f": "Rossini l'aurait écrit en moins de trois semaines."
+  },
+  "en": {
+   "q": "Who composed the opera “The Barber of Seville” (1816)?",
+   "c": [
+    "Donizetti",
+    "Rossini",
+    "Bellini",
+    "Verdi"
+   ],
+   "f": "Rossini reportedly wrote it in under three weeks."
+  },
+  "ar": {
+   "q": "من لحّن أوبرا «حلاق إشبيلية» (1816)؟",
+   "c": [
+    "دونيزيتي",
+    "روسيني",
+    "بيليني",
+    "فيردي"
+   ],
+   "f": "يقال إن روسيني كتبها في أقل من ثلاثة أسابيع."
+  },
+  "es": {
+   "q": "¿Quién compuso la ópera «El barbero de Sevilla» (1816)?",
+   "c": [
+    "Donizetti",
+    "Rossini",
+    "Bellini",
+    "Verdi"
+   ],
+   "f": "Se dice que Rossini la escribió en menos de tres semanas."
+  },
+  "pt": {
+   "q": "Quem compôs a ópera «O Barbeiro de Sevilha» (1816)?",
+   "c": [
+    "Donizetti",
+    "Rossini",
+    "Bellini",
+    "Verdi"
+   ],
+   "f": "Diz-se que Rossini a escreveu em menos de três semanas."
+  },
+  "a": 1,
+  "image": null,
+  "level": 62
  },
  {
   "image": null,
@@ -14198,6 +15903,61 @@
   }
  },
  {
+  "fr": {
+   "q": "Quel architecte a conçu la pyramide de verre du Louvre ?",
+   "c": [
+    "Jean Nouvel",
+    "Norman Foster",
+    "I. M. Pei",
+    "Renzo Piano"
+   ],
+   "f": "La pyramide a été inaugurée en 1989."
+  },
+  "en": {
+   "q": "Which architect designed the Louvre's glass pyramid?",
+   "c": [
+    "Jean Nouvel",
+    "Norman Foster",
+    "I. M. Pei",
+    "Renzo Piano"
+   ],
+   "f": "The pyramid was inaugurated in 1989."
+  },
+  "ar": {
+   "q": "أي معماري صمم الهرم الزجاجي في متحف اللوفر؟",
+   "c": [
+    "جان نوفيل",
+    "نورمان فوستر",
+    "آي. إم. باي",
+    "رينزو بيانو"
+   ],
+   "f": "دُشّن الهرم عام 1989."
+  },
+  "es": {
+   "q": "¿Qué arquitecto diseñó la pirámide de cristal del Louvre?",
+   "c": [
+    "Jean Nouvel",
+    "Norman Foster",
+    "I. M. Pei",
+    "Renzo Piano"
+   ],
+   "f": "La pirámide se inauguró en 1989."
+  },
+  "pt": {
+   "q": "Que arquiteto projetou a pirâmide de vidro do Louvre?",
+   "c": [
+    "Jean Nouvel",
+    "Norman Foster",
+    "I. M. Pei",
+    "Renzo Piano"
+   ],
+   "f": "A pirâmide foi inaugurada em 1989."
+  },
+  "a": 2,
+  "image": null,
+  "level": 65
+ },
+ {
   "image": null,
   "level": 66,
   "a": 0,
@@ -14329,6 +16089,61 @@
    "u": "Óscares",
    "f": "Igualou o recorde de «Ben-Hur» e «O Regresso do Rei»."
   }
+ },
+ {
+  "fr": {
+   "q": "Quel festival de cinéma décerne le Lion d'or ?",
+   "c": [
+    "Le festival de Locarno",
+    "Le festival de Cannes",
+    "La Mostra de Venise",
+    "La Berlinale"
+   ],
+   "f": "La Mostra, créée en 1932, est le plus ancien festival de cinéma."
+  },
+  "en": {
+   "q": "Which film festival awards the Golden Lion?",
+   "c": [
+    "Locarno",
+    "Cannes",
+    "Venice",
+    "Berlin"
+   ],
+   "f": "Founded in 1932, Venice is the oldest film festival."
+  },
+  "ar": {
+   "q": "أي مهرجان سينمائي يمنح جائزة الأسد الذهبي؟",
+   "c": [
+    "لوكارنو",
+    "كان",
+    "البندقية",
+    "برلين"
+   ],
+   "f": "تأسس مهرجان البندقية عام 1932 وهو أقدم مهرجان سينمائي."
+  },
+  "es": {
+   "q": "¿Qué festival de cine entrega el León de Oro?",
+   "c": [
+    "Locarno",
+    "Cannes",
+    "Venecia",
+    "Berlín"
+   ],
+   "f": "Creado en 1932, Venecia es el festival de cine más antiguo."
+  },
+  "pt": {
+   "q": "Que festival de cinema entrega o Leão de Ouro?",
+   "c": [
+    "Locarno",
+    "Cannes",
+    "Veneza",
+    "Berlim"
+   ],
+   "f": "Criado em 1932, Veneza é o festival de cinema mais antigo."
+  },
+  "a": 2,
+  "image": null,
+  "level": 66
  },
  {
   "image": null,
@@ -14756,6 +16571,61 @@
   }
  },
  {
+  "fr": {
+   "q": "Qui a peint « Le Déjeuner sur l'herbe » (1863) ?",
+   "c": [
+    "Gustave Courbet",
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Claude Monet"
+   ],
+   "f": "Le tableau a fait scandale au Salon des refusés."
+  },
+  "en": {
+   "q": "Who painted “Luncheon on the Grass” (1863)?",
+   "c": [
+    "Gustave Courbet",
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Claude Monet"
+   ],
+   "f": "The painting caused a scandal at the Salon des Refusés."
+  },
+  "ar": {
+   "q": "من رسم لوحة «الغداء على العشب» (1863)؟",
+   "c": [
+    "غوستاف كوربيه",
+    "إدوار مانيه",
+    "أوغست رينوار",
+    "كلود مونيه"
+   ],
+   "f": "أثارت اللوحة ضجة في «صالون المرفوضين»."
+  },
+  "es": {
+   "q": "¿Quién pintó «Almuerzo sobre la hierba» (1863)?",
+   "c": [
+    "Gustave Courbet",
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Claude Monet"
+   ],
+   "f": "El cuadro causó escándalo en el Salón de los Rechazados."
+  },
+  "pt": {
+   "q": "Quem pintou «Almoço na Relva» (1863)?",
+   "c": [
+    "Gustave Courbet",
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Claude Monet"
+   ],
+   "f": "O quadro causou escândalo no Salão dos Recusados."
+  },
+  "a": 1,
+  "image": null,
+  "level": 68
+ },
+ {
   "en": {
    "q": "What does the Italian musical term 'adagio' mean?",
    "c": [
@@ -15167,6 +17037,116 @@
  },
  {
   "fr": {
+   "q": "Qui a peint « Le Radeau de la Méduse » ?",
+   "c": [
+    "Ingres",
+    "Jacques-Louis David",
+    "Eugène Delacroix",
+    "Théodore Géricault"
+   ],
+   "f": "Le tableau s'inspire d'un naufrage survenu en 1816."
+  },
+  "en": {
+   "q": "Who painted “The Raft of the Medusa”?",
+   "c": [
+    "Ingres",
+    "Jacques-Louis David",
+    "Eugène Delacroix",
+    "Théodore Géricault"
+   ],
+   "f": "It was inspired by a shipwreck of 1816."
+  },
+  "ar": {
+   "q": "من رسم لوحة «طوف الميدوزا»؟",
+   "c": [
+    "آنغر",
+    "جاك لوي دافيد",
+    "أوجين ديلاكروا",
+    "تيودور جيريكو"
+   ],
+   "f": "استُوحيت اللوحة من غرق سفينة عام 1816."
+  },
+  "es": {
+   "q": "¿Quién pintó «La balsa de la Medusa»?",
+   "c": [
+    "Ingres",
+    "Jacques-Louis David",
+    "Eugène Delacroix",
+    "Théodore Géricault"
+   ],
+   "f": "Se inspira en un naufragio de 1816."
+  },
+  "pt": {
+   "q": "Quem pintou «A Balsa da Medusa»?",
+   "c": [
+    "Ingres",
+    "Jacques-Louis David",
+    "Eugène Delacroix",
+    "Théodore Géricault"
+   ],
+   "f": "A obra se inspira em um naufrágio de 1816."
+  },
+  "a": 3,
+  "image": null,
+  "level": 70
+ },
+ {
+  "fr": {
+   "q": "Qui a traduit en arabe les fables de « Kalîla et Dimna » au VIIIe siècle ?",
+   "c": [
+    "Ibn al-Muqaffa",
+    "Al-Jahiz",
+    "Al-Mutanabbi",
+    "Al-Hariri"
+   ],
+   "f": "Ces fables viennent du « Panchatantra » indien."
+  },
+  "en": {
+   "q": "Who translated the fables of “Kalila and Dimna” into Arabic in the 8th century?",
+   "c": [
+    "Ibn al-Muqaffa",
+    "Al-Jahiz",
+    "Al-Mutanabbi",
+    "Al-Hariri"
+   ],
+   "f": "These fables come from the Indian “Panchatantra”."
+  },
+  "ar": {
+   "q": "من ترجم حكايات «كليلة ودمنة» إلى العربية في القرن الثامن؟",
+   "c": [
+    "ابن المقفع",
+    "الجاحظ",
+    "المتنبي",
+    "الحريري"
+   ],
+   "f": "أصل هذه الحكايات كتاب «بنجاتنترا» الهندي."
+  },
+  "es": {
+   "q": "¿Quién tradujo al árabe las fábulas de «Calila y Dimna» en el siglo VIII?",
+   "c": [
+    "Ibn al-Muqaffa",
+    "Al-Yahiz",
+    "Al-Mutanabbi",
+    "Al-Hariri"
+   ],
+   "f": "Estas fábulas proceden del «Panchatantra» indio."
+  },
+  "pt": {
+   "q": "Quem traduziu para o árabe as fábulas de «Calila e Dimna» no século VIII?",
+   "c": [
+    "Ibn al-Muqaffa",
+    "Al-Jahiz",
+    "Al-Mutanabbi",
+    "Al-Hariri"
+   ],
+   "f": "Essas fábulas vêm do «Panchatantra» indiano."
+  },
+  "a": 0,
+  "image": null,
+  "level": 70
+ },
+ {
+  "fr": {
    "q": "Qui a écrit le roman « Les Misérables » ?",
    "c": [
     "Émile Zola",
@@ -15562,6 +17542,61 @@
    ]
   },
   "a": 1,
+  "image": null,
+  "level": 72
+ },
+ {
+  "fr": {
+   "q": "Qui a peint « Des glaneuses » (1857) ?",
+   "c": [
+    "Rosa Bonheur",
+    "Gustave Courbet",
+    "Jean-François Millet",
+    "Camille Corot"
+   ],
+   "f": "Le tableau est conservé au musée d'Orsay."
+  },
+  "en": {
+   "q": "Who painted “The Gleaners” (1857)?",
+   "c": [
+    "Rosa Bonheur",
+    "Gustave Courbet",
+    "Jean-François Millet",
+    "Camille Corot"
+   ],
+   "f": "The painting hangs in the Musée d'Orsay."
+  },
+  "ar": {
+   "q": "من رسم لوحة «جامعات السنابل» (1857)؟",
+   "c": [
+    "روزا بونور",
+    "غوستاف كوربيه",
+    "جان فرانسوا ميليه",
+    "كامي كورو"
+   ],
+   "f": "اللوحة محفوظة في متحف أورسيه."
+  },
+  "es": {
+   "q": "¿Quién pintó «Las espigadoras» (1857)?",
+   "c": [
+    "Rosa Bonheur",
+    "Gustave Courbet",
+    "Jean-François Millet",
+    "Camille Corot"
+   ],
+   "f": "El cuadro se conserva en el Museo de Orsay."
+  },
+  "pt": {
+   "q": "Quem pintou «As Respigadeiras» (1857)?",
+   "c": [
+    "Rosa Bonheur",
+    "Gustave Courbet",
+    "Jean-François Millet",
+    "Camille Corot"
+   ],
+   "f": "O quadro está no Museu d'Orsay."
+  },
+  "a": 2,
   "image": null,
   "level": 72
  },
@@ -16231,6 +18266,61 @@
   "level": 75
  },
  {
+  "fr": {
+   "q": "Quel architecte a conçu la « Maison sur la cascade » ?",
+   "c": [
+    "Louis Kahn",
+    "Frank Lloyd Wright",
+    "Walter Gropius",
+    "Mies van der Rohe"
+   ],
+   "f": "La maison, en Pennsylvanie, est aujourd'hui ouverte au public."
+  },
+  "en": {
+   "q": "Which architect designed Fallingwater?",
+   "c": [
+    "Louis Kahn",
+    "Frank Lloyd Wright",
+    "Walter Gropius",
+    "Mies van der Rohe"
+   ],
+   "f": "The house, in Pennsylvania, is now open to the public."
+  },
+  "ar": {
+   "q": "أي معماري صمم «منزل الشلال»؟",
+   "c": [
+    "لويس كان",
+    "فرانك لويد رايت",
+    "والتر غروبيوس",
+    "ميس فان دير روه"
+   ],
+   "f": "المنزل في بنسلفانيا ومفتوح اليوم للزوار."
+  },
+  "es": {
+   "q": "¿Qué arquitecto diseñó la «Casa de la cascada»?",
+   "c": [
+    "Louis Kahn",
+    "Frank Lloyd Wright",
+    "Walter Gropius",
+    "Mies van der Rohe"
+   ],
+   "f": "La casa, en Pensilvania, está abierta al público."
+  },
+  "pt": {
+   "q": "Que arquiteto projetou a «Casa da Cascata»?",
+   "c": [
+    "Louis Kahn",
+    "Frank Lloyd Wright",
+    "Walter Gropius",
+    "Mies van der Rohe"
+   ],
+   "f": "A casa, na Pensilvânia, está aberta ao público."
+  },
+  "a": 1,
+  "image": null,
+  "level": 75
+ },
+ {
   "type": "order",
   "level": 76,
   "image": null,
@@ -16842,6 +18932,61 @@
   }
  },
  {
+  "fr": {
+   "q": "Qui a réalisé le film « Amadeus » (1984) ?",
+   "c": [
+    "Roman Polanski",
+    "Sydney Pollack",
+    "Miloš Forman",
+    "Stanley Kubrick"
+   ],
+   "f": "Le film a remporté huit Oscars."
+  },
+  "en": {
+   "q": "Who directed “Amadeus” (1984)?",
+   "c": [
+    "Roman Polanski",
+    "Sydney Pollack",
+    "Miloš Forman",
+    "Stanley Kubrick"
+   ],
+   "f": "The film won eight Oscars."
+  },
+  "ar": {
+   "q": "من أخرج فيلم «أماديوس» (1984)؟",
+   "c": [
+    "رومان بولانسكي",
+    "سيدني بولاك",
+    "ميلوش فورمان",
+    "ستانلي كوبريك"
+   ],
+   "f": "فاز الفيلم بثماني جوائز أوسكار."
+  },
+  "es": {
+   "q": "¿Quién dirigió «Amadeus» (1984)?",
+   "c": [
+    "Roman Polanski",
+    "Sydney Pollack",
+    "Miloš Forman",
+    "Stanley Kubrick"
+   ],
+   "f": "La película ganó ocho Óscar."
+  },
+  "pt": {
+   "q": "Quem dirigiu «Amadeus» (1984)?",
+   "c": [
+    "Roman Polanski",
+    "Sydney Pollack",
+    "Miloš Forman",
+    "Stanley Kubrick"
+   ],
+   "f": "O filme ganhou oito Oscars."
+  },
+  "a": 2,
+  "image": null,
+  "level": 78
+ },
+ {
   "image": null,
   "level": 79,
   "a": 0,
@@ -17280,6 +19425,61 @@
    ],
    "f": "Tocava bandoneon."
   }
+ },
+ {
+  "fr": {
+   "q": "Qui a écrit « Le Dit du Genji » ?",
+   "c": [
+    "Matsuo Bashō",
+    "Yasunari Kawabata",
+    "Murasaki Shikibu",
+    "Sei Shōnagon"
+   ],
+   "f": "Écrit vers l'an 1000, il est souvent présenté comme l'un des premiers romans."
+  },
+  "en": {
+   "q": "Who wrote “The Tale of Genji”?",
+   "c": [
+    "Matsuo Bashō",
+    "Yasunari Kawabata",
+    "Murasaki Shikibu",
+    "Sei Shōnagon"
+   ],
+   "f": "Written around 1000, it is often called one of the first novels."
+  },
+  "ar": {
+   "q": "من كتب «حكاية غينجي»؟",
+   "c": [
+    "ماتسو باشو",
+    "ياسوناري كاواباتا",
+    "موراساكي شيكيبو",
+    "سي شوناغون"
+   ],
+   "f": "كُتبت نحو سنة 1000 وتُعدّ غالبًا من أوائل الروايات."
+  },
+  "es": {
+   "q": "¿Quién escribió «La novela de Genji»?",
+   "c": [
+    "Matsuo Bashō",
+    "Yasunari Kawabata",
+    "Murasaki Shikibu",
+    "Sei Shōnagon"
+   ],
+   "f": "Escrita hacia el año 1000, suele citarse como una de las primeras novelas."
+  },
+  "pt": {
+   "q": "Quem escreveu «O Conto de Genji»?",
+   "c": [
+    "Matsuo Bashō",
+    "Yasunari Kawabata",
+    "Murasaki Shikibu",
+    "Sei Shōnagon"
+   ],
+   "f": "Escrito por volta do ano 1000, é visto como um dos primeiros romances."
+  },
+  "a": 2,
+  "image": null,
+  "level": 80
  },
  {
   "image": null,
